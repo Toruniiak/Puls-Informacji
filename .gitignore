@@ -1,0 +1,14 @@
+# Sekrety i konfiguracja lokalna
+.env
+.env.*
+!.env.example
+
+# Zależności i logi
+node_modules/
+npm-debug.log*
+
+# Pliki runtime i tymczasowe
+*.tmp
+/uploads/*
+!/uploads/.gitkeep
+.DS_Store
