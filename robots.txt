@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin.html
 Disallow: /login.html
-Sitemap: https://pulsinformacji.github.io/sitemap.xml
+Sitemap: https://pulsinfo.pl/sitemap.xml

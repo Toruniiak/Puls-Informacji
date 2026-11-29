@@ -5,10 +5,14 @@ Responsywny, polskojęzyczny portal informacyjny z redakcyjnym panelem demonstra
 ## Wdrożenie statyczne na GitHub Pages
 
 1. Umieść pliki projektu w repozytorium GitHub i wypchnij zmiany do gałęzi `main`.
-2. W repozytorium wybierz **Settings → Pages** i ustaw publikację z gałęzi `main`, katalog `/ (root)`.
-3. Jeśli nazwa repozytorium lub konto GitHub jest inne, popraw host w `robots.txt` i `sitemap.xml`. Podmień adres organizacji w danych JSON-LD po ustaleniu domeny.
+2. W repozytorium wybierz **Settings → Pages** i ustaw publikację z gałęzi `main`, katalog `/ (root)`. W polu **Custom domain** wpisz `pulsinfo.pl`, zapisz i włącz HTTPS, gdy certyfikat będzie gotowy.
+3. Domena `pulsinfo.pl` jest ustawiona w pliku `CNAME`, adresie kanonicznym, JSON-LD, `robots.txt` i `sitemap.xml`. Skonfiguruj rekordy DNS u rejestratora zgodnie z sekcją niżej.
 4. Strona działa bez backendu. Artykuły wczytywane są z `data/articles.json`.
 5. `admin.html` działa w trybie demo: zmiany są zachowane tylko w `localStorage` bieżącej przeglądarki. Wybierz „Eksportuj articles.json”, a następnie skopiuj wyeksportowany plik do `data/articles.json` i commituj go do repozytorium, aby opublikować zmiany.
+
+### DNS dla domeny
+
+U rejestratora domeny ustaw dla domeny głównej (`@`) rekordy A na adresy GitHub Pages: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`. Ustaw rekord AAAA na `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153` i `2606:50c0:8003::153`, jeśli panel DNS obsługuje IPv6. Dla `www` ustaw CNAME na `Toruniiak.github.io`. Usuń konfliktujące rekordy A/AAAA dla `@` oraz CNAME dla `www`, jeśli wskazują inny hosting. Po propagacji DNS zweryfikuj domenę w **Settings → Pages** i włącz **Enforce HTTPS**.
 
 GitHub Pages jest hostingiem statycznym. Nie uruchamia `server.js`, nie zapewnia trwałego zapisu artykułów na serwerze ani bezpiecznej weryfikacji logowania. Nie używaj panelu demonstracyjnego jako zabezpieczonego panelu produkcyjnego.
 

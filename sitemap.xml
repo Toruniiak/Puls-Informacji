@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://pulsinformacji.github.io/</loc><changefreq>hourly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://example.github.io/article.html?slug=alert-rcb-lubelszczyzna-28-11-2026</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pulsinfo.pl/</loc><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://pulsinfo.pl/article.html?slug=alert-rcb-lubelszczyzna-28-11-2026</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://example.github.io/article.html?slug=transformacja-energetyczna-wyzwania-europy</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://example.github.io/article.html?slug=samorzady-inwestycje-transport-publiczny</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://example.github.io/article.html?slug=podsumowanie-dnia-najwazniejsze-wydarzenia</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
